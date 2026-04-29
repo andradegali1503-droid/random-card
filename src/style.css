@@ -1,5 +1,65 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
-    background: white;
+body {
+  background: green;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Carta */
+.card {
+  width: 200px;
+  height: 300px;
+  border: 2px solid black;
+  border-radius: 12px;
+  background: white;
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+/* Icono arriba */
+.icon-card-up {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 30px;
+}
+
+/* Número en el centro */
+.number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  font-weight: bold;
+}
+
+/* Icono abajo */
+.icon-card-down {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 30px;
+  transform: rotate(180deg);
+}
+
+/* Colores */
+.red {
+  color: red;
+}
+
+.black {
+  color: black;
+}
+
+button{
+    border: none;
+    background-color: black;
+    margin-left: 30px;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
 }
